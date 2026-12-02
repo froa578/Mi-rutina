@@ -1,0 +1,11 @@
+MI RUTINA 3.2 · GOKU
+
+Primera instalación: sube index.html, sw.js, manifest.webmanifest, icon-192.png e icon-512.png a la raíz del repositorio GitHub Pages. No subas el ZIP cerrado.
+
+Si ya instalaste 3.0/3.1, actualiza index.html y sw.js en el mismo repositorio. Los retratos de las 10 transformaciones están incorporados en index.html. No se necesitan archivos de imágenes adicionales. Mantén la misma dirección para conservar el almacenamiento local. Exporta un respaldo desde Ajustes antes de actualizar si ya tienes datos.
+
+Abre la URL publicada desde Safari (https://TU-USUARIO.github.io/mi-rutina/), no el visor de archivos de ChatGPT. Una vez abierta, Compartir → Agregar a pantalla de inicio. En el visor que no ejecuta JavaScript se verá una lista estática no editable.
+
+Los 20 hábitos iniciales vienen incluidos. En Ajustes puedes recuperar los que falten sin eliminar datos. Historial: últimos 7 días, con fechas previas desplegables y sin inventar registros. Se guardan los datos en el dispositivo.
+
+Los retratos son ilustraciones generadas, no imágenes oficiales. El personaje y nombres pertenecen a sus respectivos titulares.
